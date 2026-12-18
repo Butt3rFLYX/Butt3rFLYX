@@ -22,7 +22,7 @@
 
 I study cybersecurity and I run **[MAK8TECH](https://mak8tech.com)**, a free cybersecurity education project. MAK8TECH explains AI risks, scams and online safety in plain words, with separate pages for kids, teens, students, parents and older adults, in English, German, Turkish and Chinese.
 
-On GitHub I build the open-source tools behind it: small, privacy-focused security apps that run on your own device.
+On GitHub I build the free security tools behind it: small, privacy-focused apps that run on your own device.
 
 ## Protecting children online
 
