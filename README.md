@@ -1,117 +1,62 @@
-<!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0033,50:7c3aed,100:3b82f6&height=240&section=header&text=Butt3rFLYX&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=there%20is%20no%20limit%20to%20the%20larp%20%F0%9F%A6%8B&descSize=20&descAlignY=58&descColor=e9d5ff" width="100%" />
+  <a href="https://mak8tech.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/mak8tech-logo-dark.png">
+      <img src="assets/mak8tech-logo-light.png" alt="MAK8TECH" width="420">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1200&color=A855F7&center=true&vCenter=true&width=650&lines=Initializing+hacker+mode...;Downloading+more+RAM...+%E2%9C%85;Bypassing+the+mainframe...+%E2%9C%85;sudo+apt+install+skills;E%3A+Unable+to+locate+package+skills;jk+I+actually+study+cybersecurity+%F0%9F%A6%8B" />
+  <b>Cybersecurity student · Founder of MAK8TECH · Online child protection</b>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Butt3rFLYX&label=Victims%20scanned&color=7c3aed&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/status-larping-7C3AED?style=for-the-badge&logo=kalilinux&logoColor=white&labelColor=1a0b2e" />
-  <img src="https://img.shields.io/badge/hoodie-equipped-6366F1?style=for-the-badge&labelColor=1a0b2e" />
-  <img src="https://img.shields.io/badge/skill_issue-0%25-3B82F6?style=for-the-badge&labelColor=1a0b2e" />
+  <a href="https://mak8tech.com"><img src="https://img.shields.io/badge/mak8tech.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="mailto:contact@mak8tech.com"><img src="https://img.shields.io/badge/contact@mak8tech.com-D7261E?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-Mail"></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:3b82f6&height=3&section=header" width="100%" />
+---
 
-## 💀 `whoami`
+## About me
 
-```bash
-butt3rflyx@kali:~$ whoami
-> elite hacker (self-proclaimed)
-> watches mr robot as a documentary
-> has 99 cybersecurity stickers on laptop
-> terminal font size: 8 (for the aesthetic)
-> actually studying cybersecurity (for the plot twist)
-```
+I study cybersecurity and I run **[MAK8TECH](https://mak8tech.com)**, a free cybersecurity education project. MAK8TECH explains AI risks, scams and online safety in plain words, with separate pages for kids, teens, students, parents and older adults, in English, German, Turkish and Chinese.
 
-## 🖥️ Live Hacking Session™
+On GitHub I build the open-source tools behind it: small, privacy-focused security apps that run on your own device.
 
-```bash
-butt3rflyx@kali:~$ sudo hack --target nasa.gov --mode hollywood
-[sudo] password for butt3rflyx: ********
-[*] Typing really fast............... ✅
-[*] Enhancing image.................. ✅
-[*] Rerouting through 7 proxies...... ✅
-[*] Matrix rain enabled.............. ✅
-[!] FATAL: nvidia driver not found
-butt3rflyx@kali:~$ chmod 777 /
-butt3rflyx@kali:~$ # it's fine. everything is fine.
-```
+## Protecting children online
 
-## 🧠 System Status
+Keeping children safe online is the cause I care about most. Kids run into scams, blackmail and AI-generated fakes earlier than ever, and many parents don't know where to start.
 
-```text
-Larp energy      ████████████████████  100%
-Rust skills      ██████████████░░░░░░   70%  (borrow checker hates me)
-Actual hacking   ██████████░░░░░░░░░░   50%  (loading...)
-Sleep            ██░░░░░░░░░░░░░░░░░░   10%
-Energy drinks    ████████████████████  999%  (overflow detected)
-```
+With MAK8TECH I work on that:
 
-## 📈 The Larp-to-Real Pipeline
+- **Learning paths** written for [kids](https://mak8tech.com/path-kids), [teens](https://mak8tech.com/path-teens) and [parents](https://mak8tech.com/path-parents)
+- **Hands-on lab** in the browser, including a [password game for kids](https://mak8tech.com/lab-monster) and a [phishing trainer](https://mak8tech.com/lab-phishing)
+- **[Help now](https://mak8tech.com/help)**: clear first steps when someone is scammed, hacked or threatened
 
-```diff
-+ [✓] Phase 1: buy black hoodie
-+ [✓] Phase 2: install Kali Linux before learning `ls`
-+ [✓] Phase 3: set up fastfetch + cmatrix on boot
-+ [✓] Phase 4: enroll in cybersecurity degree   <-- character development
-! [~] Phase 5: actually understand networking
-- [ ] Phase 6: root
-```
+If you work in child protection, at a school or in a youth organisation and want to work together, write to me at **contact@mak8tech.com**.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:7c3aed&height=3&section=header" width="100%" />
+## Projects
 
-## 🛠️ Arsenal
+| Project | What it does | Built with |
+|---|---|---|
+| **[CIPHERIS](https://github.com/Butt3rFLYX/CIPHERIS)** | Hide encrypted messages inside images. Fully offline, no account, no cloud. Argon2id + XChaCha20-Poly1305. macOS, Windows, Linux. | Rust |
+| **[flyxpass](https://github.com/Butt3rFLYX/flyxpass)** | Check how strong a password is and whether it was leaked, without ever sending the password (Have I Been Pwned, k-anonymity). | Python |
+| **[Butt3rFLYXDetect](https://github.com/Butt3rFLYX/Butt3rFLYXDetect)** | Real-time body, hand and face landmark detection with YOLO11 and MediaPipe. Runs locally for privacy. | Python |
+| **[ImageSteganography](https://github.com/Butt3rFLYX/ImageSteganography)** | Desktop app with GUI for image steganography using the LSB method. | Python |
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,js,py,c,bash,linux,kali,arch,docker,git,vim&theme=dark&perline=11" />
+## What I work with
+
+<p>
+  <img src="https://skillicons.dev/icons?i=rust,py,c,js,bash,linux,docker,git&theme=light" alt="Rust, Python, C, JavaScript, Bash, Linux, Docker, Git">
 </p>
 
-<details>
-<summary><b>🔓 click for the non-larp section (real skills, no cap)</b></summary>
-<br>
+- **Secure software:** cryptography (Argon2id, XChaCha20-Poly1305), privacy by design, offline-first apps
+- **Networking & security:** TCP/IP, subnetting, Wireshark, Nmap, Burp Suite, Linux hardening
+- **Currently learning:** secure software development with MISRA C, Frama-C and Rust
 
-| Area | Stuff |
-|---|---|
-| 🎓 UNI | B.Sc. Cyber Security (in progress) |
-| 🌐 Networking | TCP/IP, Subnetting, Wireshark |
-| 🔍 Pentesting | Nmap, Burp Suite, Metasploit |
-| 🐧 Linux | Bash scripting, permissions (the correct ones), hardening |
-| 🦀 Dev | Rust, JavaScript |
-| 🚩 CTFs | TryHackMe / HackTheBox (ye okey HackTheBox is the last larp too) |
-
-</details>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:3b82f6&height=3&section=header" width="100%" />
-
-## 📊 look i can Hack
+---
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Butt3rFLYX&show_icons=true&hide_border=true&border_radius=12&bg_color=30,1a0b2e,0d1b3e&title_color=C084FC&icon_color=60A5FA&text_color=E2E8F0&ring_color=A855F7&custom_title=Mainframe%20Access%20Log" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Butt3rFLYX&layout=compact&hide_border=true&border_radius=12&bg_color=30,1a0b2e,0d1b3e&title_color=C084FC&text_color=E2E8F0&custom_title=Languages%20I%20Larp%20In" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Butt3rFLYX&hide_border=true&border_radius=12&background=0d1117&ring=A855F7&fire=60A5FA&currStreakLabel=C084FC&sideLabels=93C5FD&currStreakNum=ffffff&sideNums=ffffff&dates=94A3B8&stroke=2e1065" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Butt3rFLYX&bg_color=0d1117&color=C084FC&line=7C3AED&point=60A5FA&area=true&area_color=7C3AED&hide_border=true&radius=12&custom_title=Hacking%20Activity%20(totally%20real)" width="100%" />
-</p>
-
-## 🐍 Snake eating my commits thats why i have not much
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Butt3rFLYX/Butt3rFLYX/output/github-snake-dark.svg" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1200&color=60A5FA&center=true&vCenter=true&width=500&lines=I'm+in.;rerouting+through+4+servers...;there+is+no+limit+to+the+larp+%F0%9F%A6%8B" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:7c3aed,100:1a0033&height=130&section=footer" width="100%" />
+  <sub>Questions, ideas or a project together? <a href="mailto:contact@mak8tech.com">contact@mak8tech.com</a> · <a href="https://mak8tech.com">mak8tech.com</a></sub>
 </p>
